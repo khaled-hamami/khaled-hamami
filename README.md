@@ -46,7 +46,7 @@ Also: OpenStack, Podman, boto3, OpenTofu
 ### Portfolio
 
 <p align="center">
-  <a href="https://www.khaledhm.tech">
+  <a target="_blank" href="https://www.khaledhm.tech">
     <img src="https://api.microlink.io/?url=https%3A%2F%2Fwww.khaledhm.tech&screenshot=true&meta=false&embed=screenshot.url" alt="Preview of khaledhm.tech" width="700" />
   </a>
 </p>

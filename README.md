@@ -1,18 +1,64 @@
-<img alt="banner"  src="https://user-images.githubusercontent.com/76880102/157709681-304db8cb-e8b8-46b3-93a5-d37d4f40c698.PNG" />
-<h1 align="center">Hi, I'm Khaled Hammami</h1>
-<h3 align="center">I'm a Full-Stack Developer</h3>
-
-- 🌱 I’m currently learning **Cloud**
-
-- 👯 I’m looking to collaborate on **Saas web apps**
-
-- 👨‍💻 All of my projects are available at [https://KhaledHm.tn](https://KhaledHm.tn)
-
-- 📫 How to reach me **https://www.linkedin.com/in/KhaledHm/**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Khaled%20Hammami&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Cloud%20Engineering%20Student%20%C2%B7%20Full-Stack%20Developer&descAlignY=60&descSize=16" alt="banner" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.khaledhm.tech"><img src="https://img.shields.io/badge/Portfolio-khaledhm.tech-black?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/khaledhm/"><img src="https://img.shields.io/badge/LinkedIn-khaledhm-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:khaledhm740@gmail.com"><img src="https://img.shields.io/badge/Email-khaledhm740@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&center=true&vCenter=true&width=520&lines=Build+it.;Ship+it.;Keep+it+running." alt="Build it. Ship it. Keep it running." />
+</p>
+
+---
+
+### About
+
+Cloud engineering student specializing in Cloud Infrastructure Management, and a full-stack developer. I build applications and the infrastructure they run on, and I'm most interested in how an application is built, shipped, and kept running reliably.
+
+Before moving into cloud, I earned a degree in Information Systems Development from ISET Nabeul and concluded my studies with a secure customer onboarding system with facial recognition and OCR for Banque de Tunisie. My projects and more details are on my [portfolio](https://www.khaledhm.tech).
+
+### What I work on
+
+| | |
+|---|---|
+| **Cloud & automation** | AWS, infrastructure as code with Terraform/OpenTofu, scripting cloud resources with boto3 |
+| **Containers & orchestration** | Docker, Podman, Kubernetes |
+| **Systems & networking** | Linux administration, server management, virtualization (OpenStack), network configuration and protocols |
+| **Full-stack development** | Next.js, NestJS, TypeScript, REST and GraphQL APIs, authentication and role-based access |
+| **Mobile** | Flutter apps backed by ASP.NET Core |
+
+### Stack
+
+**Cloud & infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform,docker,linux,bash,git,nginx" alt="cloud and infrastructure" />
+
+**Development**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nestjs,nodejs,express,django,flutter,graphql,tailwind" alt="development" />
+
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" alt="databases" />
+
+Also: OpenStack, Podman, boto3, OpenTofu
+
+### Portfolio
+
+<p align="center">
+  <a href="https://www.khaledhm.tech">
+    <img src="https://api.microlink.io/?url=https%3A%2F%2Fwww.khaledhm.tech&screenshot=true&meta=false&embed=screenshot.url" alt="Preview of khaledhm.tech" width="700" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.khaledhm.tech"><b>Visit khaledhm.tech →</b></a>
+</p>
+
+### Languages
+
+English (fluent) · French (advanced) · Arabic (native)
+
+### Contact
+
+Open to talking about cloud, infrastructure and software engineering: [email](mailto:khaledhm740@gmail.com) or [LinkedIn](https://www.linkedin.com/in/khaledhm/).
